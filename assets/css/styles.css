@@ -1,0 +1,189 @@
+/*=============== GOOGLE FONTS - Insert link for typography ===============*/
+@import url("https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Pacifico&display=swap");
+
+/*=============== VARIABLES CSS ===============*/
+
+:root {
+  --header-height: 3.5rem;
+
+  /*========== Colors ==========*/
+  /* Color mode HSL(hue, saturation, lightness) */
+  --color-primary: hsl(350, 70%, 65%);
+  --color-primary-hover: hsl(350, 70%, 62%);
+  --color-secondary: hsl(350, 40%, 20%);
+  --color-heading: hsl(350, 28%, 15%);
+  --color-text: hsl(350, 25%, 28%);
+  --color-white: hsl(0, 0%, 100%);
+  --color-background: hsl(350, 95%, 90%);
+  --color-surface: hsl(350, 100%, 97%);
+
+  /*========== Font and typography ==========*/
+  --font-family-base: "Montserrat", sans-serif;
+  --font-family-display: "Pacifico", cursive;
+
+  --font-size-xs: 0.75rem;
+  --font-size-sm: 0.813rem;
+  --font-size-base: 0.938rem;
+  --font-size-md: 1rem;
+  --font-size-lg: 1.25rem;
+  --font-size-xl: 1.5rem;
+  --font-size-2xl: 2rem;
+  --font-size-3xl: 3rem;
+
+  /*========== Font weight ==========*/
+  --font-weight-regular: 400;
+  --font-weight-medium: 500;
+  --font-weight-semibold: 600;
+  --font-weight-bold: 700;
+
+  /*========== Spacing ==========*/
+  --spacing-xs: 0.25rem;
+  --spacing-sm: 0.5rem;
+  --spacing-md: 1rem;
+  --spacing-lg: 1.5rem;
+  --spacing-xl: 2rem;
+  --spacing-2xl: 3rem;
+  --spacing-3xl: 5rem;
+
+  /*========== z-index ==========*/
+  --z-index-dropdown: 10;
+  --z-index-sticky: 20;
+  --z-index-fixed: 100;
+  --z-index-modal: 1000;
+  --z-index-tooltip: 1100;
+}
+
+/*========== Responsive typography ==========*/
+@media (width >= 1150px) {
+  :root {
+    --font-size-xs: 0.813rem;
+    --font-size-sm: 0.875rem;
+    --font-size-base: 1rem;
+    --font-size-md: 1.25rem;
+    --font-size-lg: 1.5rem;
+    --font-size-xl: 2.25rem;
+    --font-size-2xl: 4rem;
+    --font-size-3xl: 5rem;
+  }
+}
+
+/*=============== BASE ===============*/
+* {
+  box-sizing: border-box;
+  padding: 0;
+  margin: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body,
+input,
+button {
+  font-family: var(--font-family-base);
+  font-size: var(--font-size-base);
+}
+
+body {
+  background-color: var(--color-background);
+  color: var(--color-text);
+}
+
+input,
+button {
+  background: none;
+  border: none;
+  outline: none;
+}
+
+h1,
+h2,
+h3,
+h4 {
+  color: var(--color-heading);
+  font-weight: var(--font-weight-medium);
+  font-family: var(--font-family-display);
+  line-height: 1.2;
+}
+
+ul {
+  list-style: none;
+}
+
+a {
+  text-decoration: none;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+
+/*=============== REUSABLE CSS CLASSES ===============*/
+.container {
+  max-width: 1120px;
+  margin-inline: auto;
+  padding-inline: 1rem;
+}
+
+.grid {
+  display: grid;
+  gap: 1.5rem;
+}
+
+.section {
+  padding-block: 5rem 1rem;
+}
+
+.section__title {
+  text-align: center;
+  font-size: var(--font-size-2xl);
+  margin-bottom: 1.5rem;
+}
+
+.main {
+  overflow: hidden;
+}
+
+/*=============== HEADER & NAV ===============*/
+
+/* Change header styles */
+
+/* Active link */
+
+/*=============== HOME SECTION ===============*/
+
+/* Swiper class */
+
+/*=============== BUTTON ===============*/
+
+/*=============== ABOUT SECTION ===============*/
+
+/*=============== PRODUCTS SECTION ===============*/
+
+/* Swiper class */
+
+/*=============== NEW SECTION ===============*/
+
+/* Swiper class */
+
+/*=============== CONTACT SECTION ===============*/
+
+/*=============== FOOTER ===============*/
+
+/*=============== SCROLL BAR ===============*/
+
+/*=============== SCROLL UP ===============*/
+
+/* Show Scroll Up */
+
+/*=============== BREAKPOINTS ===============*/
+/* For small devices <> */
+
+/* For medium devices <> */
+
+/* For large devices <> */
+
+/* For 2K resolutions <> */
