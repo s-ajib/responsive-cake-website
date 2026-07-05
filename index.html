@@ -37,7 +37,45 @@
   </head>
   <body>
     <!--==================== HEADER & NAV ====================-->
-    <header class="header" id="header"></header>
+    <header class="header" id="header">
+      <nav class="nav container">
+        <a href="index.html" class="nav__logo">
+          <img src="assets/img/logo.svg" alt="" />
+          <span>Delizia</span>
+        </a>
+
+        <div class="nav__menu" id="nav-menu">
+          <ul class="nav__list">
+            <li><a href="#home" class="nav__link">Home</a></li>
+            <li><a href="#about" class="nav__link">About Us</a></li>
+            <li><a href="#products" class="nav__link">Products</a></li>
+            <li><a href="#new" class="nav__link">New</a></li>
+            <li><a href="#contact" class="nav__link">Contact</a></li>
+          </ul>
+
+          <!-- Nav Close Button -->
+
+          <button
+            type="button"
+            class="nav__close"
+            id="nav-close"
+            aria-label="Close Button"
+          >
+            <i class="ri-close-large-line" aria-hidden="true"></i>
+          </button>
+        </div>
+
+        <!-- Nav Toggle -->
+        <button
+          type="button"
+          class="nav__toggle"
+          id="nav-toggle"
+          aria-label="Toggle Button"
+        >
+          <i class="ri-menu-line" aria-hidden="true" aria-expanded="false"></i>
+        </button>
+      </nav>
+    </header>
 
     <!--==================== MAIN ====================-->
     <main class="main">
