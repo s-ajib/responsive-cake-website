@@ -148,7 +148,88 @@ img {
 }
 
 /*=============== HEADER & NAV ===============*/
+.header {
+  position: fixed;
+  top: 0;
+  right: 0;
+  left: 0;
+  background-color: var(--color-background);
+  z-index: var(--z-index-fixed);
+  transition: box shadow 0.4s;
+}
 
+.nav {
+  position: relative;
+  height: var(--header-height);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.nav__logo {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.nav__logo img {
+  width: var(--font-size-xl);
+}
+
+.nav__logo span {
+  font-family: var(--font-family-display);
+  font-size: var(--font-size-md);
+  color: var(--color-heading);
+}
+
+.nav__toggle {
+  font-size: var(--font-size-xl);
+  color: var(--color-heading);
+  cursor: pointer;
+}
+
+.nav__menu {
+  position: fixed;
+  top: 0;
+  right: -120%;
+  width: 80%;
+  height: 100%;
+  background-color: var(--color-background);
+  padding: 7rem 0 2rem 2rem;
+  box-shadow: -2px 0 16px hsla(350, 70%, 20%, 0.1);
+  transition: right 0.4s;
+}
+
+.nav__list {
+  display: flex;
+  flex-direction: column;
+  gap: 2.5rem;
+}
+
+.nav__link {
+  color: var(--color-heading);
+  font-weight: var(--font-weight-semibold);
+  transition: color 0.4s;
+}
+
+.nav__link:hover {
+  color: var(--color-primary);
+}
+
+.nav__close {
+  position: absolute;
+  top: 1rem;
+  right: 1rem;
+  font-size: var(--font-size-xl);
+  color: var(--color-heading);
+  cursor: pointer;
+}
+
+/* Show menu */
+
+.show-menu {
+  right: 0;
+}
 /* Change header styles */
 
 /* Active link */
@@ -185,5 +266,37 @@ img {
 /* For medium devices <> */
 
 /* For large devices <> */
+@media (width >= 1150px) {
+  .container {
+    padding-inline: 2rem;
+  }
+
+  .section {
+    padding-block: 7rem 2rem;
+  }
+
+  .nav {
+    height: calc(var(--header-height) + 2rem);
+  }
+
+  .nav__close,
+  .nav__toggle {
+    display: none;
+  }
+
+  .nav__menu {
+    position: static;
+    width: auto;
+    height: auto;
+    background-color: transparent;
+    padding: 0;
+    box-shadow: none;
+  }
+
+  .nav__list {
+    flex-direction: row;
+    gap: 4rem;
+  }
+}
 
 /* For 2K resolutions <> */
