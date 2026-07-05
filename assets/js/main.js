@@ -32,9 +32,34 @@ navList.addEventListener("click", (e) => {
 });
 
 /*=============== HOME SWIPER ===============*/
-
+const swiperHome = new Swiper(".home__swiper", {
+  loop: true,
+  grabCursor: true,
+  speed: 800,
+  effect: "creative",
+  creativeEffect: {
+    prev: {
+      translate: ["-120%", 0, -500],
+      rotate: [0, 0, -45],
+      opacity: 0,
+    },
+    next: {
+      translate: ["120%", 0, -500],
+      rotate: [0, 0, 45],
+      opacity: 0,
+    },
+  },
+  autoplay: {
+    delay: 3000,
+    disableOnInteraction: false,
+  },
+});
 /*=============== CHANGE HEADER STYLES ===============*/
-
+const scrollHeader = () => {
+  const header = document.getElementById('header');
+  this.scrollY >= 50 ? header.classList.add('scroll-header') : header.classList.remove('scroll-header');
+}
+window.addEventListener('scroll', scrollHeader);
 /*=============== PRODUCTS SWIPER ===============*/
 
 /*=============== NEW SWIPER ===============*/
